@@ -3,13 +3,13 @@
   "five_hour": {
     "used_percent": 2,
     "resets_at": "12-15 10:45",
-    "resets_at_epoch": 1797360311
+    "resets_at_epoch": 1797360312
   },
   "weekly": {
     "used_percent": 69,
     "resets_at": "12-18 20:25",
-    "resets_at_epoch": 1797654310
+    "resets_at_epoch": 1797654311
   },
-  "updated_at": "2026-12-15 09:49",
-  "updated_at_epoch": 1797356961
+  "updated_at": "2026-12-15 10:19",
+  "updated_at_epoch": 1797358771
 }
