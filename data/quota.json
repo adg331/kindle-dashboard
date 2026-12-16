@@ -6,10 +6,10 @@
     "resets_at_epoch": 1797386471
   },
   "weekly": {
-    "used_percent": 0,
+    "used_percent": 1,
     "resets_at": "12-22 13:01",
     "resets_at_epoch": 1797973271
   },
-  "updated_at": "2026-12-15 16:20",
-  "updated_at_epoch": 1797380440
+  "updated_at": "2026-12-15 16:50",
+  "updated_at_epoch": 1797382245
 }
