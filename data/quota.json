@@ -1,15 +1,15 @@
 {
   "plan": "Plus",
   "five_hour": {
-    "used_percent": 37,
+    "used_percent": 47,
     "resets_at": "12-23 02:14",
     "resets_at_epoch": 1798020870
   },
   "weekly": {
-    "used_percent": 75,
+    "used_percent": 76,
     "resets_at": "12-26 16:10",
     "resets_at_epoch": 1798330219
   },
-  "updated_at": "2026-12-23 01:28",
-  "updated_at_epoch": 1798018126
+  "updated_at": "2026-12-23 01:58",
+  "updated_at_epoch": 1798019934
 }
